@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../ENTORNO DE DESRROLLO"
+		},
+		{
+			"path": "../../../../../xampp/prueba_PHP"
+		}
+	],
+	"settings": {
+		"xml.downloadExternalResources.enabled": true,
+		"liveServer.settings.multiRootWorkspaceName": "Lenguajes de marcas"
+	}
+}

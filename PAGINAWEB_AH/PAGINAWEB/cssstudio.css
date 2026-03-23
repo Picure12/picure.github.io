@@ -1,0 +1,66 @@
+
+        body {
+            background-image: url("img/fondo.webp");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            color: white;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+    
+		h1,h2{
+			text-align: center;
+			font-family: 'Orbitron' sans-serif;
+		}
+		
+		h1{
+			position: fixed;   /* Fija el elemento en la pantalla */
+            top: 0;            /* Lo coloca en la parte superior */
+            left: 0;
+            width: 100%;       /* Ocupa todo el ancho */
+            background: black; /* Fondo para que no se mezcle con el contenido */
+            padding: 10px;
+            margin: 0;
+            text-align: center;
+            color: rgb(224, 223, 223);
+            z-index: 1000;     /* Asegura que esté por encima de otros elementos */
+		}
+		.studio>div{
+			width: 25%;
+			min-width: 300px;
+	
+		}
+
+		.studio{
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+            gap: 30px;      
+            padding: 40px;  
+		}
+
+		.item {
+            width: 10%;
+            min-width: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;  
+        }
+       
+        .studio .item {
+            flex: 0 0 calc(50% - 60px); 
+            max-width: 400px;           
+            text-align: center;
+        }
+        .studio .item img{
+            position: sticky;
+            width: 80%;              
+            height: 300px;            
+            object-fit: cover;        
+            object-position: center;  
+            display: block;    
+                   
+        }
+      
